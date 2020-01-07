@@ -5,5 +5,5 @@ This is an instruction **How to install synopackage on your own Synology's DSM.*
 * Installed package Docker
 
 ## Instruction
-# Download image
+### Download image
 
