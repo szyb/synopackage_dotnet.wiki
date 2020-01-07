@@ -17,3 +17,5 @@ This is an instruction **How to install synopackage on your own Synology's DSM.*
 2. Click on the downloaded image
 3. Click "Launch" button
 
+TBC...
+
