@@ -27,8 +27,24 @@ This is an instruction **How to install synopackage on your own Synology's DSM.*
 ![05_docker_advanced_settings](https://user-images.githubusercontent.com/1598139/72012238-e1354980-325b-11ea-9013-300cbea0a130.png)
 1. (Optional) if you wish to auto-restart (after restart the device) you may check "Enable auto-restart"
 ### Launch wizard (step 3 - volume)
+Here you can map application cache folder to your folder located in DSM shared folder. This is very useful if you plan to update docker image of synopackage in the future, because application will not download icons twice. It will be done just once.
+
 ![06_docker_volume](https://user-images.githubusercontent.com/1598139/72012250-e7c3c100-325b-11ea-8576-5bc754e30766.png)
-Here you can map application cache folder to your folder located in DSM shared folder. This is very useful if you plan to update docker image of synopackage in the future
+
+1. Click "Add folder" button
+
+![07_docker_volume_create_folder](https://user-images.githubusercontent.com/1598139/72012756-c9aa9080-325c-11ea-8838-3abcc85788f2.png)
+
+1. Choose "docker" shared folder
+2. Type your volume name, i.e. "synopackage_cache"
+3. Click "Ok" button
+4. Click "Select" button
+
+### Launch wizard (step 3 - port settings)
+![08_docker_port_settings](https://user-images.githubusercontent.com/1598139/72013143-9caaad80-325d-11ea-82d1-b52fa6c66fe6.png)
+
+1. Type port, on which the app will be visible on your NAS, i.e. 8080
+
 
 
 TBC...
