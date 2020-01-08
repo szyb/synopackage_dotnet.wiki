@@ -63,9 +63,10 @@ Go to "Container" tab
 
 ![10_docker_container_is_running](https://user-images.githubusercontent.com/1598139/72013856-01b2d300-325f-11ea-87ff-27dc76ca0512.png)
 
-Open your browser and navigate to "http://[your_NAS_IP/quickconnect_name]:8080". You should see the website:
+Open your browser and navigate to "http://[your_NAS_IP/quickconnect_name]:8080". You should see the website
 
+![11_synopackage](https://user-images.githubusercontent.com/1598139/72014177-af25e680-325f-11ea-9ba0-03e0460d726e.png)
 
+Now you may setup your settings - click red blinking settings icon on the top right) and set your model and version.
 
-TBC...
-
+That's it!
