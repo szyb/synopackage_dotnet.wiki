@@ -1,8 +1,10 @@
 This is an instruction **How to install synopackage on your own Synology's DSM.**
 
 ## Prerequisites
+* You may need to know what is Docker, Image and Container.
 * DSM device with Intel processor (this is the requirement for the Docker package)
-* Installed package Docker
+* Installed package "Docker"
+
 
 ## Instruction
 ### Download image
@@ -67,6 +69,6 @@ Open your browser and navigate to "http://[your_NAS_IP/quickconnect_name]:8080".
 
 ![11_synopackage](https://user-images.githubusercontent.com/1598139/72014177-af25e680-325f-11ea-9ba0-03e0460d726e.png)
 
-Now you may setup your settings - click red blinking settings icon on the top right) and set your model and version.
+Now you may setup your settings (click red blinking settings icon on the top right) and set your model and version.
 
 That's it!
