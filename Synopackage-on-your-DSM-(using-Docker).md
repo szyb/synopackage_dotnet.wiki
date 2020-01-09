@@ -18,7 +18,7 @@ This is an instruction **How to install synopackage on your own Synology's DSM.*
 1. Go to "Image" registry & wait for download complete
 2. Click on the downloaded image
 3. Click "Launch" button
-4. Choose tag (screen below)  - see [which tag to choose](wiki)?
+4. Choose tag (screen below)  - see [which tag to choose](https://github.com/szyb/synopackage_dotnet/wiki/Docker-image---tags)?
 
 ![03_docker_launch_choose_tag](https://user-images.githubusercontent.com/1598139/72011648-97982f00-325a-11ea-8a47-3e3fbf7f62a6.png)
 ### Launch wizard (step 1)
